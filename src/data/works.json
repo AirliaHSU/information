@@ -18,9 +18,9 @@
     ],
     "tools": [
       "Illustrator",
-      "PS",
-      "AE",
-      "PR"
+      "Photoshop",
+      "After Effects",
+      "Premiere Pro"
     ]
   },
   {
@@ -41,8 +41,8 @@
     ],
     "tools": [
       "Illustrator",
-      "PS",
-      "AE"
+      "Photoshop",
+      "After Effects"
     ]
   },
   {
@@ -64,8 +64,8 @@
     ],
     "tools": [
       "Illustrator",
-      "PS",
-      "AE"
+      "Photoshop",
+      "After Effects"
     ]
   },
   {
@@ -88,12 +88,12 @@
       "歌詞字幕"
     ],
     "tools": [
-      "GPT",
+      "ChatGPT",
       "Seedance",
       "Flow",
       "Dreamina",
-      "Live2D",
-      "AE"
+      "Live2D Cubism",
+      "After Effects"
     ]
   },
   {
@@ -115,12 +115,12 @@
       "歌詞字幕與字卡"
     ],
     "tools": [
-      "GPT",
+      "ChatGPT",
       "Seedance",
       "Flow",
       "Dreamina",
-      "Live2D",
-      "AE"
+      "Live2D Cubism",
+      "After Effects"
     ]
   },
   {
@@ -142,13 +142,13 @@
       "標題字卡設計"
     ],
     "tools": [
-      "GPT",
+      "ChatGPT",
       "Nano Banana",
       "Seedream",
       "Seedance",
-      "PS",
-      "AI",
-      "AE"
+      "Photoshop",
+      "Illustrator",
+      "After Effects"
     ]
   },
   {
@@ -170,12 +170,12 @@
       "後製合成"
     ],
     "tools": [
-      "Live2D",
-      "GPT",
+      "Live2D Cubism",
+      "ChatGPT",
       "Blender",
       "Higgsfield",
       "Suno",
-      "AE"
+      "After Effects"
     ]
   },
   {
@@ -195,8 +195,8 @@
       "物理設定"
     ],
     "tools": [
-      "Live2D",
-      "AE"
+      "Live2D Cubism",
+      "After Effects"
     ]
   },
   {
