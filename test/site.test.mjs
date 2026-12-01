@@ -33,6 +33,13 @@ test('portfolio excludes freelance sections, CTAs and quote mail templates', () 
   }
 });
 
+test('both pages show the showreel in the hero, outside the work panels', () => {
+  for (const html of [freelance, portfolio]) {
+    const hero = html.slice(html.indexOf('<section class="hero">'), html.indexOf('id="works"'));
+    assert.ok(hero.includes(`data-video="${data.profile.showreel.videoId}"`));
+  }
+});
+
 test('freelance retains each service and preselects the clicked plan', () => {
   const links = mailLinks(freelance);
   for (const plan of data.services.plans) {
@@ -63,6 +70,6 @@ test('one data edit propagates to both variants and HTML text is escaped', () =>
     const html = renderPage({ ...changed, variant });
     assert.ok(html.includes('Updated &lt;work&gt; &amp; &quot;title&quot;'));
     assert.ok(workIds(html).includes('additional-animation'));
-    assert.equal((html.match(/data-video=/g) || []).length, changed.works.filter(work => work.videoId).length);
+    assert.equal((html.match(/data-video=/g) || []).length, changed.works.filter(work => work.videoId).length + (changed.profile.showreel ? 1 : 0));
   }
 });

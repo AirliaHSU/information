@@ -747,3 +747,7 @@ body[data-variant] .work-grid .work-card:hover {
     font-size: .86rem;
   }
 }
+
+/* Showreel under the hero introduction */
+.hero-reel { width: 100%; max-width: 880px; margin: 8px auto 0; }
+.hero-reel .inline-player { display: block; }

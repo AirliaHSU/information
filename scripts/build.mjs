@@ -19,6 +19,7 @@ export async function build() {
   const paths = config.pages.map(page => page.path);
   if (new Set(paths).size !== paths.length) throw new Error('頁面路徑不可重複');
   for (const path of paths) if (!/^(?:[\w-]+\/)*$/.test(path)) throw new Error(`無效頁面路徑：${path}`);
+  if (profile.showreel && !/^[\w-]{11}$/.test(profile.showreel.videoId)) throw new Error('無效 Showreel YouTube ID');
   const assets = [profile.avatar, config.shareImage];
   for (const work of works) {
     if (!['animation', 'character', 'logo', 'storyboard'].includes(work.category)) throw new Error(`無效作品類別：${work.id}`);

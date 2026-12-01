@@ -16,7 +16,13 @@ export function hero(profile, variant, href, asset) {
     <div class="hero-text"><h1 class="hero-name">${escape(profile.name)}</h1>
     <div class="hero-role"><strong>${escape(variant.role)}</strong>${escape(variant.roleSuffix)}</div>
     <p class="hero-tagline">${escape(variant.tagline)}</p></div>
-  </div></section>`;
+  </div>${showreel(profile.showreel)}</section>`;
+}
+
+function showreel(reel) {
+  if (!reel) return '';
+  const id = escape(reel.videoId);
+  return `<div class="hero-reel"><a class="video-cover" href="https://www.youtube.com/watch?v=${id}" data-video="${id}" data-title="${escape(reel.videoTitle)}" aria-label="播放：${escape(reel.videoTitle)}"><img src="https://i.ytimg.com/vi/${id}/maxresdefault.jpg" alt="${escape(reel.videoTitle)}" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${id}/hqdefault.jpg'"><span class="play-label">▶ 播放 Showreel</span></a></div>`;
 }
 
 export function intro(profile) {
